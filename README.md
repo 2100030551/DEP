@@ -279,11 +279,7 @@ python upload_s3.py
 | Query     | Aggregated insights           |
 | Store     | Data uploaded to AWS S3       |
 
----
 
-## 🗣️ Interview Explanation
-
-> “I built an end-to-end ETL pipeline where transaction data is extracted from CSV, cleaned using Python Pandas, stored in MySQL using SQL, and finally uploaded to AWS S3 for scalable cloud storage.”
 
 ---
 
@@ -294,3 +290,4 @@ python upload_s3.py
 * SQL Aggregations
 * Cloud Storage using AWS S3
 * Python-based
+
